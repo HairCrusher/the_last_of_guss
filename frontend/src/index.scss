@@ -1,0 +1,49 @@
+@use "shared/lib/variables.scss" as *;
+@import "../assets/briannetod.css";
+
+:root {
+  font-family:
+    "BrianneTod",
+    "Roboto",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: $text-color;
+}
+
+body,
+html,
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  background-color: $background-color-secondary;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+input {
+  font: inherit;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #ccd2dc;
+  width: 100%;
+  box-sizing: border-box;
+}

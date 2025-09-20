@@ -1,0 +1,12 @@
+@font-face {
+  font-family: "BrianneTod";
+  src: url("./fonts/briannetod.eot"); /* IE 9 Compatibility Mode */
+  src:
+    url("./fonts/briannetod.eot?#iefix") format("embedded-opentype"),
+    /* IE < 9 */ url("./fonts/briannetod.woff2") format("woff2"),
+    /* Super Modern Browsers */ url("./fonts/briannetod.woff") format("woff"),
+    /* Firefox >= 3.6, any other modern browser */ url("./fonts/briannetod.ttf")
+      format("truetype"),
+    /* Safari, Android, iOS */ url("./fonts/briannetod.svg#briannetod")
+      format("svg"); /* Chrome < 4, Legacy iOS */
+}

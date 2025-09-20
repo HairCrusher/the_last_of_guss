@@ -1,0 +1,29 @@
+{
+  "name": "the-last-of-guss-backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "db:start": "docker compose -f ../docker-compose.dev.yaml up -d",
+    "db:stop": "docker compose -f ../docker-compose.dev.yaml down"
+  },
+  "dependencies": {
+    "@fastify/jwt": "^9.0.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "fastify": "^5.1.0",
+    "pg": "^8.11.5",
+    "reflect-metadata": "^0.1.13",
+    "typeorm": "^0.3.20",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20.12.7",
+    "@types/uuid": "^9.0.7",
+    "typescript": "^5.4.5",
+    "tsx": "^4.7.1"
+  }
+}

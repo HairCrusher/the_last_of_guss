@@ -1,0 +1,13 @@
+@use "sass:color";
+
+$primary-color: #dad35d;
+$secondary-color: #a19c25;
+
+$border-color: #443c05;
+$text-color: #141414;
+$background-color: #919211;
+$background-color-secondary: #141414;
+
+@function darken($color, $amount) {
+  @return color.adjust($color, $lightness: -$amount);
+}

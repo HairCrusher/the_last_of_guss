@@ -1,0 +1,22 @@
+@use "shared/lib/variables.scss" as *;
+
+.tableWrapper {
+  margin-top: 1rem;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  overflow: hidden;
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th,
+  td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+  }
+
+  tbody tr:nth-child(odd) {
+    background: darken($background-color, 10%);
+  }
+}

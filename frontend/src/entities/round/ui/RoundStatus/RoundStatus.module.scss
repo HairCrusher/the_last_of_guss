@@ -1,0 +1,20 @@
+@use "shared/lib/variables.scss" as *;
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  &.active {
+    background: $primary-color;
+  }
+  &.cooldown {
+    background: darken($secondary-color, 2%);
+  }
+  &.finished {
+    background: darken($secondary-color, 10%);
+  }
+}

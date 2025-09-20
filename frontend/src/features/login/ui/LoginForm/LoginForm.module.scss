@@ -1,0 +1,28 @@
+@use "shared/lib/variables.scss" as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  .label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-weight: 600;
+  }
+
+  input {
+    background: darken($background-color, 10%);
+    outline-color: $primary-color;
+    border-color: $border-color !important;
+    &::placeholder {
+      color: $primary-color;
+    }
+  }
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.9rem;
+}

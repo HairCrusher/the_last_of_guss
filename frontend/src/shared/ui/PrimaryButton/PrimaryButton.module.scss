@@ -1,0 +1,19 @@
+@use "shared/lib/variables.scss" as *;
+
+.button {
+  background: $primary-color;
+  color: $text-color;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+
+  &:disabled {
+    background: darken($primary-color, 10%);
+    cursor: not-allowed;
+  }
+
+  &:hover {
+    box-shadow: 0px 0px 5px $primary-color;
+  }
+}

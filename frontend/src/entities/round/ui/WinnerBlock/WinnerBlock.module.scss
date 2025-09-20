@@ -1,0 +1,9 @@
+@use "shared/lib/variables.scss" as *;
+
+.wrapper {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: $primary-color;
+  border: 2px solid $border-color;
+}

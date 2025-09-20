@@ -1,0 +1,1 @@
+export { GooseArea } from "./GooseArea";

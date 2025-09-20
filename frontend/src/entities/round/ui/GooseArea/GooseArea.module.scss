@@ -1,0 +1,77 @@
+@use "shared/lib/variables.scss" as *;
+
+.wrapper {
+  position: relative;
+  background: url("./bg.png");
+  background-size: auto 100%;
+  background-repeat: repeat;
+  height: 600px;
+  border: 5px $border-color solid;
+
+  .goose {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 80%;
+    transform-origin: 50% 90%;
+
+    &.shake {
+      animation: shake 0.5s ease-in-out !important;
+    }
+  }
+
+  &.active {
+    .goose {
+      cursor: pointer;
+      animation: wiggle 1.5s ease-in-out infinite;
+    }
+  }
+}
+
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: translateX(-50%) rotate3d(1, 1, 0.5, 0deg);
+  }
+  25% {
+    transform: translateX(-50%) rotate3d(1, 1, 0.5, -20deg);
+  }
+  50% {
+    transform: translateX(-50%) rotate3d(1, 1, 0.5, 20deg);
+  }
+  75% {
+    transform: translateX(-50%) rotate3d(1, 1, 0.5, -10deg);
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(-50%) translateX(0);
+  }
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: translateX(-50%) translateX(-3px);
+  }
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: translateX(-50%) translateX(3px);
+  }
+}
+
+.bottomSlot {
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
